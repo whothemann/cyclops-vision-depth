@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+myvenv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Project artifacts (regenerated locally; not part of the repo)
+weights/
+weights_finetuned/
+weights_finetuned_v*/
+ground_truth/
+output_refined/
+output_refined_v*/
+output_pi/
+output_new_weights/
+assets/
+
+# Large generated outputs
+*.npy
+*.html
+comparison.html

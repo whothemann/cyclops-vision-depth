@@ -1,0 +1,4 @@
+# Raspberry Pi 5 deployment — no PyTorch needed.
+onnxruntime>=1.16
+numpy>=1.24
+pillow>=10.0
