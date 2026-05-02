@@ -2,7 +2,7 @@
 
 Indoor fine-tuning of a ~1.3M-parameter monocular depth model for real-time
 inference on a Raspberry Pi 5. Built in 48 hours at the **European Defense
-Tech Hackathon Porto (April 2025) — 2nd place**.
+Tech Hackathon Porto (April 2026) — 2nd place**.
 
 This repo is the engineering counterpart to the
 [Cyclops-Vision](https://github.com/whothemann/Cyclops-Vision) pitch repo.
